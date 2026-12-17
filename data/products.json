@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bagasse-round-plate",
+    "name": "Round bagasse plates",
+    "category": "Bagasse",
+    "material": "Sugarcane bagasse",
+    "description": "A clean, versatile plate option for everyday meals, gatherings and food service.",
+    "pack": "Pack quantity to be confirmed",
+    "price": null,
+    "featured": true,
+    "image": "/assets/bagasse-round-plates.webp",
+    "active": true
+  },
+  {
+    "id": "bagasse-compartment-tray",
+    "name": "Compartment meal trays",
+    "category": "Bagasse",
+    "material": "Sugarcane bagasse",
+    "description": "A practical format for serving meals with separate portions.",
+    "pack": "Pack quantity to be confirmed",
+    "price": null,
+    "featured": true,
+    "image": "/assets/bagasse-compartment-tray.webp",
+    "active": true
+  },
+  {
+    "id": "bagasse-bowls",
+    "name": "Bagasse bowls",
+    "category": "Bagasse",
+    "material": "Sugarcane bagasse",
+    "description": "A versatile bowl option for snacks, sides and meals.",
+    "pack": "Pack quantity to be confirmed",
+    "price": null,
+    "featured": true,
+    "image": "/assets/bagasse-bowls.webp",
+    "active": true
+  },
+  {
+    "id": "areca-leaf-plates",
+    "name": "Areca leaf plates",
+    "category": "Areca leaf",
+    "material": "Areca palm leaf",
+    "description": "Distinctive leaf-based serveware for occasions and food service.",
+    "pack": "Pack quantity to be confirmed",
+    "price": null,
+    "featured": true,
+    "image": "/assets/areca-leaf-plates.webp",
+    "active": true
+  },
+  {
+    "id": "areca-leaf-bowls",
+    "name": "Areca leaf bowls",
+    "category": "Areca leaf",
+    "material": "Areca palm leaf",
+    "description": "Natural-texture bowls for considered serving and presentation.",
+    "pack": "Pack quantity to be confirmed",
+    "price": null,
+    "featured": false,
+    "image": "/assets/areca-leaf-bowls.webp",
+    "active": true
+  },
+  {
+    "id": "bagasse-cups",
+    "name": "Bagasse cups",
+    "category": "Drinkware",
+    "material": "Supplier specification required",
+    "description": "Ask us about available cup sizes, lids and pack options.",
+    "pack": "Pack quantity to be confirmed",
+    "price": null,
+    "featured": false,
+    "image": "/assets/bagasse-cups.webp",
+    "active": true
+  }
+]
